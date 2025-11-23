@@ -1,0 +1,72 @@
+/* Blocks.css code by JTW Nov 2025 */
+
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/* Here is one of many  CSS rules you will need... */
+/* This is the "Turns out" block */
+#one {
+
+    width:10em;
+     border: 5px blue solid;
+     padding: 5px;
+     margin: 5px;
+    position: fixed; bottom: 0; right: 0; width:300px;
+
+}
+/* This is the "All you need" block */
+#two {
+
+    width:10em;
+    border: 5px green solid;
+     padding: 5px;
+     margin: 5px;
+    position: fixed; top: 50px; right: 0; width:300px;
+
+}
+
+/* This is the "Crime fighters" block */
+#three {
+
+    width:10em;
+     border: 5px orange solid;
+     padding: 5px;
+     margin: 5px;
+    position: fixed; top: 50px; left: 0; width:300px;
+
+}
+/* This is the "Great minds" block */
+#four {
+
+    width:10em;
+     border: 5px yellow solid;
+     padding: 5px;
+     margin: 5px;
+    position: fixed; bottom: 0; left: 0; width:300px;
+
+}
+
+/* This is the Green link back to the DJ4E site block */
+
+/* First set up a white bar across the top to secure the space */
+p#link {
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    padding: 15px;
+    width: 100%;
+    margin:0;
+}
+/* Now to format the link text */
+p#link a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: green;
+    padding: 0px;
+}
+/* and finally just a little hover trick to make it look pretty */
+#link:hover {
+  background-color: darkgreen;
+}
